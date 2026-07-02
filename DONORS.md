@@ -5,335 +5,370 @@ contributors, as well as occasional paid contributors thanks to the financial
 support of generous donors.
 
 The ways to donate to the project, as well as details on how the funds are
-used, are described on [Godot's website](https://godotengine.org/donate).
+used, are described on [Godot's website](https://fund.godotengine.org).
 
-The following is a list of the current monthly donors, to be have their
+The following is a list of the current monthly donors, who will have their
 generous deed immortalized in the next stable release of Godot Engine.
+
+## Patrons
+
+    Scorewarrior <https://scwr.gg/godot>
 
 ## Platinum sponsors
 
-    Enjin Coin <https://enjincoin.io>
+    Battlefield Studios <https://portal.battlefield.com/>
+    JetBrains <https://www.jetbrains.com/lp/rider-godot/>
+    Mega Crit <https://www.megacrit.com/>
+    Mike Klubnika <https://mikeklubnika.com/>
+    W4 Games <https://w4games.com/>
 
 ## Gold sponsors
 
-    Gamblify <https://www.gamblify.com>
-    GameDev.TV <https://gdev.tv/godot>
-    Image Campus <https://www.imagecampus.edu.ar>
+    Arm <https://www.arm.com/>
+    Prehensile Tales <https://prehensile-tales.com>
+    Robot Gentleman <http://robotgentleman.com/>
 
-## Mini sponsors
+## Silver sponsors
 
-    Alan Beauchamp
-    Andrew Dunai
-    Arda Erol
-    Brandon Lamb
-    Christian Uldall Pedersen
-    Christoph Woinke
-    Edward Flick
-    GameDev.net
-    Hein-Pieter van Braam
-    Jamal Alyafei
-    Javary Games
-    Jay Sistar
-    Justin Arnold
-    Kyle Szklenski
-    Leona Eden
-    Matthieu Huvé
-    Maxim Karsten
+    Bippinbits <https://bippinbits.com/>
+    Blobfish Games <https://www.blobfishgames.com/>
+    Broken Rules <https://brokenrul.es>
+    Chasing Carrots <https://www.chasing-carrots.com>
+    Copia Wealth Studios <https://copiawealthstudios.com/>
+    Evil Trout Inc. <https://eviltrout.com/>
+    Games by Malcs <https://gamesbymalcs.com/>
+    Null <https://null.com/>
+    Playful Studios <https://playfulstudios.com/>
+    Re-Logic <https://re-logic.com/>
+    Sentry <https://sentry.io/welcome/?utm_source=godotengine&utm_medium=paid-community&utm_campaign=gaming-fy26q3-evergreen&utm_content=static-ad-godot-eng-sponsor-trysentry>
+    Wavedash <https://wavedash.com>
+
+## Diamond members
+
+    Acerola <https://www.youtube.com/@Acerola_t>
+    Charlie "Flayra" Cleveland <https://www.charliecleveland.com>
+    Kanda <https://www.kanda.dk>
+    Petr Kharitonov <https://petrkharitonov.com/>
+    Sylv <https://rankith.itch.io/unnamed-space-idle-prototype>
+    And 1 anonymous donor
+
+## Titanium members
+
+    Adriaan de Jongh <https://adriaan.games>
+    Basically Games
+    Deloryan <https://www.deloryan.com/>
+    Draknek & Friends <https://www.draknek.org/>
+    Eugene Denisenko <https://craft.sc/>
+    Garry Newman
+    Gerhard Gubler <https://www.gubler-it.ch>
+    Jordan Ryder <https://github.com/jordan-ryder>
+    Justo Delgado Baudí <https://portfolio.mrcdk.com/>
+    Kenney <https://kenney.nl/>
+    MathArtBang <https://mathartbang.itch.io/>
+    Matt Hall <https://littlethingsgame.com>
+    Midjiwan AB <https://www.midjiwan.com>
+    Miguel Piedrafita <https://miguel.build>
+    NekTek Games <https://nektek.games/>
+    PolyMars <https://youtube.com/@PolyMarsLIVE>
+    PoseMy.Art <https://PoseMy.Art>
+    Purple Moss Collectors <https://purplemosscollectors.com>
+    RPG in a Box <https://www.rpginabox.com>
+    Space Kraken Studios <https://www.spacekraken.studio/>
+    Tiago Magalhães <https://azerkail.github.io/>
+    TrampolineTales <https://TrampolineTales.com/>
+    And 1 anonymous donor
+
+## Platinum members
+
+    @reilaos
+    Andy Touch
+    BlockImperiumGames (BIG)
+    Bytten Studio
+    Caspar Kleijne
+    Christopher Shifflett
+    Cody Bentley
+    Cody Tidwell
+    Cristian P.
+    Daniel Cooper
+    Darrin Massena
+    DrDeadlock
+    Emergo Entertainment
+    Eric Burns
+    Estee Studio, LLC
+    Fabio Alessandrelli
+    Francis Nguyen
+    Gerard Laan
+    GrammAcc
+    Huge Workshop
+    iCommitGames
+    Jason Hamilton
+    Jeremy Blouir
+    Jonah Stich
+    Josh Anthony
+    Justin McGettigan
+    k1r4n8
+    Liam M
+    Ludvig Temperli Risan
+    Matthew Ekenstedt
+    Memories in 8Bit
+    Michael Alexsander
     Mike King
-    Nathan Warden
+    Miles(Wedomi Games)
+    Nassor Frazier-Silva
     Neal Gompa (Conan Kudo)
-    Patrick Aarstad
-    Pers
-    "Rainway "
-    Ruslan Mustakov
-    Slobodan Milnovic
-    StarFlare Software
-    Stephan Lanfermann
-    Stoney Meyerhoeffer
-    thechris
-    VilliHaukka
-
-## Gold donors
-
-    Asdf
-    cheese65536
-    David Gehrig
-    Edward E
-    K9Kraken
-    Manuele Finocchiaro
-    Nathanael Beisiegel
-    Officine Pixel S.n.c.
-    Retro Village
-    Valorware
-    Zashi
-    Zaven Muradyan
-
-    13MHz
-    Allen Schade
-    Andreas Schüle
-    Austen McRae
-    Daniel Lynn
-    David Giardi
-    Florian Breisch
-    Gary Oberbrunner
-    Gero
-    Jay Horton
-    Johannes Wuensch
-    Jon Woodward
-    Joshua Lesperance
-    Justo Delgado Baudí
-    Krzysztof Dluzniewski
-    Moonwards
-    Mored1984
-    Not Invader Zim
-    paul gruenbacher
-    Paul LaMotte
-    Rob Messick
-    Sergey
-    Svenne Krap
-    William Wold
-    Wyatt Goodin
-    Xananax
-
-    BanjoNode2D
-    Beliar
-    Chris Serino
-    Christian Padilla
-    Conrad Curry
-    Craig Smith
-    Daniel Egger
-    Dean Harmon
-    Ivan Trombley
-    Joan Fons
-    John
-    Krzysztof Jankowski
-    Laurence Bannister
-    Lucas Ferreira Franca
-    Markus Wiesner
-    Nathan Lundquist
-    Rami
-    Robert Willes
-    Robin Arys
-    Ronnie Ashlock
-    ScottMakesGames
-    Thomas Bjarnelöf
-    Wojciech Chojnacki
-    Xavier PATRICELLI
-    Zaq Poi
-
-    Alessandra Pereyra
-    Alexey Dyadchenko
-    Amanda Haldy
-    Benjamin W Flint
-    Chau Siu Hung
-    Chris Brown
-    Chris Goddard
-    Chris Petrich
-    Christian Leth Jeppesen
-    Cody Parker
-    ComicSads
-    D
-    Deadly Lampshade
-    E.G.
-    Eric
-    Eric Monson
-    Ethan Bennis
-    Eugenio Hugo Salgüero Jáñez
-    Eulogio Enamorado Pallares
-    flesk
-    GGGames.org
-    Giovanni Solimeno
-    Guilherme Felipe de C. G. da Silva
-    Heath Hayes
-    Hysteria
-    Jeppe Zapp
-    Jose Malheiro
-    Juan T Chen
-    Juraj Móza
-    Klavdij Voncina
-    Leandro Voltolino
-    Lukáš Rendvanský
-    Marius Kamm
-    Martin Eigel
-    Marvin
-    Max R.R. Collada
-    Nick Nikitin
-    Oliver Dick
-    oziatek
-    Pete Goodwin
-    Ranoller
-    ray-tracer
-    Ruben Soares Luis
-    Samuel Judd
-    Sofox
-    Stoned Xander
-    Tobias Bocanegra
-    WytRabbit
-    Xavier Fumado Beltran
-    Zachariah Gibbons
-
-## Silver donors
-
-    1D_Inc
-    2drealms
-    Adam Brunnmeier
-    Adam  Carr
-    Adam Smeltzer
-    Adisibio
-    Alder Stefano
-    Alessandro Senese
-    Alexander Gillberg
-    Alexander Koppe
-    Andreas Krampitz
-    Anthony Bongiovanni
-    Arthur S. Muszynski
-    Artur Barichello
-    Aubrey Falconer
-    Avencherus
-    Bailey
-    Bastian Böhm
-    Benedikt
-    Ben Vercammen
-    Bernd Jänichen
-    Blair Allen
-    Brandon
-    Bryan Stevenson
-    Carl Winder
-    Carwyn Edwards
-    Chris Chapin
-    Christian Baune
-    Christian Winter
-    Collin Shooltz
-    Daniel Johnson
-    Daniel Kaplan
-    DanielMaximiano
-    David Cravens
-    David May
-    Dominik Wetzel
-    DOXA
-    Edward Herbert
-    Elmeri '- Duy Kevin Nguyen
-    Eric Martini
-    Eric McCarthy
-    Eric Williams
-    Fabian Becker
-    fengjiongmax
-    Foomf
-    G3Dev sàrl
-    George Lesica
-    Gerrit Großkopf
-    Grant Clarke
-    Greg Olson
-    Guldoman
-    Haley Aycock
-    Heribert Hirth
-    Hunter Jones
-    ialex32x
-    Igor Buzatovic
-    Jaime Ruiz-Borau Vizárraga
-    Jako Danar
-    Jeff Hungerford
-    Jeremy Kahn
-    Joao Senerchia
-    Joel Fivat
-    Johan Lindberg
-    Jonas Rudlang
-    Jonas Yamazaki
-    Jonathan G
-    Jonathan Martin
-    Jonathan Nieto
-    Jonathon
-    Jon Bonazza
-    Jon Sully
-    Josh 'Cheeseness' Bush
-    Juanfran
-    Juan Negrier
-    Judd
-    Julian Murgia
-    Justin Luk
-    KC Chan
-    Kevin Boyer
-    Kevin van Rooijen
-    Klagsam
-    KsyTek Games
-    Kuan Cheang
-    kycho
-    Linus Lind Lundgren
-    Luis Moraes
-    Macil
-    magodev
-    Major Haul
-    Malcolm
-    Markus Michael Egger
-    Matthias Grandis
-    Matt Welke
-    Maxwell
-    Mertcan Mermerkaya
-    mhilbrunner
-    Michael Dürwald
-    Michael Gringauz
-    Michael Labbe
-    Mikael Olsson
-    MoM
-    Moritz Laass
-    Moritz Weissenberger
-    Natrim
-    nee
-    Neil Blakey-Milner
-    Nick Pavlica
-    Niclas Eriksen
-    Nicolás Montaña
-    Nicolas SAN AGUSTIN
-    nitenook
-    Pan Ip
-    Pascal Grüter
-    Patrick Nafarrete
-    Paul Gieske
-    Paul Mason
-    Paweł Kowal
-    Phillip Ryals
-    Pierre-Igor Berthet
-    Pietro Vertechi
-    Piotr Kaczmarski
-    Prokhorenko Leonid
-    Psyagnostic
-    Rafael
-    rayos
+    Nikita Blizniuk
+    Raptor85
     Rémi Verschelde
-    Ricardo Alcantara
-    Richman Stewart
-    Roger Burgess
-    Roger Smith
-    Roland Rząsa
-    Roman Tinkov
-    Sasori Olkof
-    Sebastian Michailidis
-    Shane Spoor
-    Sootstone
-    Theo Cranmore
-    Théo Hay
-    Thibault Barbaroux
-    Thomas Bell
-    Thomas Holmes
-    Thomas Kurz
-    tiansheng li
-    Tim
-    Tim Drumheller
-    Tom Larrow
-    Troy Austin
-    Tryggve Sollid
-    Tyler Stafos
-    UltyX
-    Vaiktorg
-    Victor
-    Viktor Ferenczi
-    Vladimir Soukup
-    waka nya
-    William Gervasio
-    William Hogben
-    Wout Standaert
+    Ryan Heath
+    Sacha & Solène Waked
+    Silver Creek Entertainment
+    Stephan Kessler
+    Stephen Rice
+    Studio Respite
+    theysayheygreg
+    TigerJ
+    Walaber Entertainment
+    Ziva.sh - Godot AI Agent
+    And 7 anonymous donors
 
-## Bronze donors
+## Gold members
+
+    2 Nerdy Nerds
+    73unny
+    80px
+    @Murbenchik
+    A. Friedman
+    Abigail F.
+    Addison H
+    Admiral Potato
+    Ajat BlackSun
+    Alan Fernandez
+    Alberto Cardona López
+    Alex McKinney
+    alMoo Games
+    Alnis Smidchens
+    Alva Majo
+    Ammerfest
+    Amora B.
+    Andrea Monzini
+    Andreas Kilian (Sunnyslope Games)
+    AndreasOM
+    Andrew Eiche
+    Anfinor Games
+    AnyPage.ai
+    Ariya Studio
+    Artur Klemens
+    Asher Glick
+    Axthelm
+    Ben Rog-Wilhelm
+    Ben Sarsgard [Final Screw]
+    Benjamin Bridges
+    Bryce Dixon
+    Bäckdahl
+    c64cosmin
+    Carl van der Geest
+    Carlo Cabanilla
+    Carlo del Mundo
+    Carlos Ramírez
+    Casual Garage Coder
+    Chaff Games
+    Chamber of Light, Flower and Essence Incorporated*
+    Chet Faliszek
+    Chocolate Software
+    Chris Backas
+    Christian Sueiras
+    Christine Elisabeth Koppel
+    Cindy Trieu
+    Codex404
+    Conquintor
+    cora
+    Corey Robinson
+    Crni Medved
+    Daniel Eichler
+    Daniel Krafft
+    Daniel Marsh
+    David Gehrig
+    David Jones-Gilardi
+    David Snopek
+    Deakcor
+    DIGITAL ILIAD
+    Disco Cat
+    Distorted Realities
+    DitherDream
+    Dominic Harris
+    Dominik Frizel
+    Dosimada
+    DullyDev
+    Dustuu
+    Dylan Dromard
+    Eamonn Irvine
+    Edelweiss
+    eelSkillz
+    Ends
+    EntroPi Games
+    Eric Brand
+    Fail Forward Games
+    Faisal Al-Kubaisi (QatariGameDev)
+    Felix Adam
+    FeralBytes
+    Frozen Fractal
+    Game Foundry
+    Geoffroy Warin
+    GeoStage
+    GlassBrick
+    Going Loud Studios
+    Grau
+    Grzegorz Wereszko
+    Guangzhou Lingchan
+    Holly Stubbs
+    Huedeane
+    Illyan
+    Immaculate Lift Studio
+    insomniacKoala
+    Intrepid Marmot LLC
+    Ione 15
+    Isaac Clerencia
+    Isaac Marovitz
+    Isaac W
+    Ivan Tabashki
+    jakemiki
+    Jason Cawood
+    Jeff Hungerford
+    Jesse Douglas
+    Jesús Chicharro
+    JezerM
+    Johannes Wuensch
+    John Anders Stav
+    John Brown
+    Jonas Yamazaki
+    Jonathan
+    Jonathan Bass
+    Jordan Chap
+    Josh Jones
+    Joshua OddBloom
+    José Canepa
+    Julian Todd
+    K
+    Kagia Benjamin
+    Kalydi Balázs
+    KAR Games
+    Karl Bittner
+    Kevin Morrell
+    kevin@guonaudio
+    KOGA Mitsuhiro (@shiena)
+    korinVR
+    Kostya Stankevych
+    Kristian Kriehl
+    Lars Thießen
+    LavishBehemoth
+    Lee Ingram
+    Leo Fruehstueck
+    LePlacard
+    Lisandro Lorea (Red Mage Games)
+    Logan Apple
+    LokiShell Games
+    Los Lecheros Maincreros
+    LoveCraftStudio.AI
+    Luca Junge
+    Luca Vazzano
+    Lui
+    Luke_Username
+    Lyaaaaa Games
+    m1n1ster
+    Madison Nicole Videogames
+    Mara Huldra
+    Mara Huldra
+    Marcos Vinícius Marcon (Krakaton Games)
+    Marek Belski
+    Maskerade Games
+    Matt Mazzatenta
+    Matthias B.
+    Maxfield
+    Meanwhile SRL
+    Michael Gooch
+    Michel Trottier-McDonald
+    Mike Matthews
+    Modus Ponens
+    Moshe Harris
+    Moth Soup
+    Mr. Byte
+    MRSG
+    NEKERAFA
+    nezticle
+    Nicolas Everhart
+    Niklas Wahrman
+    NotNet
+    Oasin Wolf
+    Officine Pixel
+    ohanaya3
+    Okatima AB
+    ole-luk-oje
+    Oscar Robin
+    osje44
+    ovym
+    Parade of Rain
+    Patrick Traynor
+    Paul Bettner
+    Paul Lawitzki
+    Pete Goodwin
+    Peter Langmayr
+    Petr Maláč
+    Phobos001
+    pirey
+    Polytoria
+    Péter Horváth-Lázár
+    Rafa Laguna
+    re:thinc
+    RedEye Games
+    Reid Hannaford
+    Request
+    Ric Janus Sapasap
+    Richard Ivánek
+    Robin Six
+    Rodz Labs
+    Roelof Pieters
+    Ronny Mühle
+    Rubén Rüger
+    Samuel Judd
+    shazzner
+    Sheeta Games
+    Shifty The Dev
+    Shiny Shinken
+    Sofox
+    Spoony Panda
+    Sten Seifert - Aron_dc
+    Stormbrew
+    Studio Vii
+    Sunaba
+    Tanner Storment
+    tenuki
+    Terry Cavanagh
+    terry kasey
+    ThatGamer
+    Thomas Kurz
+    Thomas Lobig
+    Tobias Bocanegra
+    Tobias Holewa
+    Tom Francis
+    Tom Langwaldt
+    Trent Lee
+    Trevor Slocum
+    tukon
+    Twirlin' Curtis
+    Uriel Campos
+    Vincent Foulon
+    Watchinofoye
+    Xelarender
+    Yannik2K
+    Yukihiro Sayama
+    yura
+    zikes
+    Zoey Smith
+    ૮ ˶ᵔ ᵕ ᵔ˶ ა
+    嗯大爷
+    And 116 anonymous donors
+
+## Silver and bronze donors
 
 There are even more donors that support the project with a small monthly donation.
 Every bit counts and we thank every one of them for their amazing support!
