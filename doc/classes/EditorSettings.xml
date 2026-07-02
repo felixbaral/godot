@@ -1231,8 +1231,14 @@
 			- [b]Selected Only[/b] will only draw them for selected items.
 			- [b]All[/b] will always draw them for all items.
 		</member>
-		<member name="interface/theme/follow_system_theme" type="bool" setter="" getter="">
-			If [code]true[/code], the editor theme preset will attempt to automatically match the system theme.
+		<member name="interface/theme/auto_night_mode/follow_system_theme" type="bool" setter="" getter="">
+			If [code]true[/code], separate light and dark theme presets will be used, automatically switching to match the system's light/dark mode.
+		</member>
+		<member name="interface/theme/auto_night_mode/color_preset_light" type="String" setter="" getter="">
+			The editor color preset to use when the system is in light mode. Only effective when [member interface/theme/auto_night_mode/follow_system_theme] is [code]true[/code].
+		</member>
+		<member name="interface/theme/auto_night_mode/color_preset_dark" type="String" setter="" getter="">
+			The editor color preset to use when the system is in dark mode. Only effective when [member interface/theme/auto_night_mode/follow_system_theme] is [code]true[/code].
 		</member>
 		<member name="interface/theme/icon_and_font_color" type="int" setter="" getter="">
 			The icon and font color scheme to use in the editor.

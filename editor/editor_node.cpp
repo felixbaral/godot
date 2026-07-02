@@ -1103,7 +1103,7 @@ void EditorNode::_notification(int p_what) {
 				scan_changes_timer->stop();
 			}
 
-			follow_system_theme = EDITOR_GET("interface/theme/follow_system_theme");
+			follow_system_theme = EDITOR_GET("interface/theme/auto_night_mode/follow_system_theme");
 			use_system_accent_color = EDITOR_GET("interface/theme/use_system_accent_color");
 
 			if (EditorThemeManager::is_generated_theme_outdated()) {
@@ -9573,7 +9573,7 @@ EditorNode::EditorNode() {
 		}
 	}
 
-	follow_system_theme = EDITOR_GET("interface/theme/follow_system_theme");
+	follow_system_theme = EDITOR_GET("interface/theme/auto_night_mode/follow_system_theme");
 	use_system_accent_color = EDITOR_GET("interface/theme/use_system_accent_color");
 }
 

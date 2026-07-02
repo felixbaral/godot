@@ -55,6 +55,8 @@ public:
 
 		String style;
 		String preset;
+		String preset_light;
+		String preset_dark;
 		String spacing_preset;
 
 		Color base_color;

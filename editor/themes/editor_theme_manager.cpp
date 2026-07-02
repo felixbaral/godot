@@ -244,6 +244,8 @@ EditorThemeManager::ThemeConfiguration EditorThemeManager::_create_theme_config(
 
 	config.style = EDITOR_GET("interface/theme/style");
 	config.preset = EDITOR_GET("interface/theme/color_preset");
+	config.preset_light = EDITOR_GET("interface/theme/auto_night_mode/color_preset_light");
+	config.preset_dark = EDITOR_GET("interface/theme/auto_night_mode/color_preset_dark");
 	config.spacing_preset = EDITOR_GET("interface/theme/spacing_preset");
 
 	config.base_color = EDITOR_GET("interface/theme/base_color");
@@ -289,15 +291,15 @@ EditorThemeManager::ThemeConfiguration EditorThemeManager::_create_theme_config(
 
 	// Handle color preset.
 	{
-		const bool follow_system_theme = EDITOR_GET("interface/theme/follow_system_theme");
+		const bool follow_system_theme = EDITOR_GET("interface/theme/auto_night_mode/follow_system_theme");
 		const bool use_system_accent_color = EDITOR_GET("interface/theme/use_system_accent_color");
 		DisplayServer *display_server = DisplayServer::get_singleton();
 		Color system_base_color = display_server->get_base_color();
 		Color system_accent_color = display_server->get_accent_color();
 
 		if (follow_system_theme) {
-			String dark_theme = "Default";
-			String light_theme = "Light";
+			String dark_theme = config.preset_dark;
+			String light_theme = config.preset_light;
 
 			config.preset = light_theme; // Assume light theme if we can't detect system theme attributes.
 
@@ -372,11 +374,6 @@ EditorThemeManager::ThemeConfiguration EditorThemeManager::_create_theme_config(
 			EditorSettings::get_singleton()->set_initial_value("interface/theme/contrast", config.contrast);
 			EditorSettings::get_singleton()->set_initial_value("interface/theme/draw_extra_borders", config.draw_extra_borders);
 			EditorSettings::get_singleton()->set_initial_value("interface/theme/icon_saturation", config.icon_saturation);
-		}
-
-		if (follow_system_theme && system_base_color != Color(0, 0, 0, 0)) {
-			config.base_color = system_base_color;
-			config.preset = "Custom";
 		}
 
 		if (use_system_accent_color && system_accent_color != Color(0, 0, 0, 0)) {
